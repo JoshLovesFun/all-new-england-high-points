@@ -1,0 +1,11 @@
+# Keep local AI instructions and workflow private
+.github/
+
+# Keep local preparation scripts private
+scripts/
+
+# Keep local town input private
+town-input/
+
+# Keep local VS Code settings private
+.vscode/

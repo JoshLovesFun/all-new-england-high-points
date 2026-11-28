@@ -468,5 +468,20 @@
     "photos_link": [
       "images/dummy.jpg"
     ]
+  },
+  {
+    "state": "New Hampshire",
+    "municipality": "Newton",
+    "name": "Sargent Hill",
+    "latitude": 42.8621,
+    "longitude": -71.0478,
+    "height_m": 86.6,
+    "height_ft": 284.1,
+    "what3words": "plan.divers.suffers",
+    "photos_link": [
+      "images/NH/Newton/1.jpg",
+      "images/NH/Newton/2.jpg",
+      "images/NH/Newton/3.jpg"
+    ]
   }
 ]
